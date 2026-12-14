@@ -1,0 +1,36 @@
+# dependencies
+node_modules
+.tools/
+.corepack/
+.yarn-global/
+.chrome-profile/
+.miktex/
+**/.next/
+**/artifacts/
+**/cache/
+**/generated/
+**/deployments/
+*.tsbuildinfo
+.env
+.env.*
+
+# yarn
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# eslint
+.eslintcache
+
+# misc
+.DS_Store
+
+# IDE
+.vscode
+.idea
+
+# cli
+dist
